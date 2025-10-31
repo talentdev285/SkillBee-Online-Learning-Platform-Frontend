@@ -1,0 +1,9 @@
+{
+  "name": "SkillBeeAI Studio",
+  "description": "An advanced AI playground to interact with generative models for chat, media generation, and building custom flows. Powered by Google Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "prompt": ""
+}
